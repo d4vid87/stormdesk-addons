@@ -1,6 +1,6 @@
 # StormDesk add-ons for Home Assistant
 
-Home Assistant OS add-on for [StormDesk](https://github.com/d4vid87/stormdesk) — a
+Home Assistant OS add-on for [StormDesk](https://mystormdesk.com/) — a
 self-hosted dashboard for your own weather station.
 
 ## Install
@@ -24,7 +24,7 @@ configures itself on first run, and appears in your sidebar.
 
 ## Also worth knowing
 
-- [StormDesk itself](https://github.com/d4vid87/stormdesk) — desktop apps, Docker, Android.
+- [StormDesk itself](https://mystormdesk.com/) — desktop apps, Docker, Android.
 - [The Home Assistant guide](https://github.com/d4vid87/stormdesk/blob/main/docs/homeassistant.md) — MQTT setup, the entity list, blueprints, the JSON API.
 - [ha-stormdesk](https://github.com/d4vid87/ha-stormdesk) — a custom integration, for a weather entity with a forecast or for a house with no broker.
 
